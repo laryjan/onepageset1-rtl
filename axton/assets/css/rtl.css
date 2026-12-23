@@ -1,0 +1,773 @@
+.navbar-brand {
+    margin-right: 0;
+}
+.navbar-light .navbar-nav {
+    margin-right: auto;
+    margin-left: 0;
+}
+.navbar-light .navbar-nav .nav-item:first-child .nav-link {
+    margin-right: 0;
+    margin-left: 13px;
+}
+.navbar-light .navbar-nav .nav-item:last-child .nav-link {
+    margin-left: 0;
+    margin-right: 13px;
+}
+.banner-content {
+    text-align: right;
+}
+.banner-content .social ul {
+    padding-right: 0;
+}
+.banner-content .social ul li {
+    margin-left: 15px;
+    margin-right: 0;
+}
+.banner-content .social ul li:last-child {
+    margin-left: 0;
+}
+.overview-box .about-content {
+    padding-right: 52px;
+    padding-left: 40px;
+    text-align: right;
+}
+.overview-box .about-content i {
+    right: 0;
+    left: auto;
+}
+.overview-box .about-content .btn-box .white-color-btn {
+    margin-right: 8px;
+    margin-left: 0;
+}
+.overview-box .experience-list ul {
+    padding-right: 0;
+    text-align: right;
+}
+.overview-box .skills-list .skill-item {
+    text-align: right;
+}
+.overview-box .skills-list .skill-item .skill-header .skill-percentage {
+    left: 0;
+    right: auto;
+}
+.overview-box .skills-list .skill-item .skill-bar .bar-inner .bar {
+    right: 0px;
+    left: auto;
+}
+.single-projects-box .projects-content {
+    right: 0;
+    left: auto;
+    text-align: right;
+}
+.single-projects-box:hover .projects-content::before {
+    opacity: 1;
+    visibility: visible;
+    width: 100%;
+}
+.single-projects-box .projects-content::before {
+    right: 0;
+    left: auto;
+}
+.testimonials-image {
+    margin-left: 20px;
+    margin-right: 0;
+}
+.single-team-box .team-member-content .social {
+    padding-right: 0;
+}
+.subscribe-content .newsletter-content button {
+    left: 0;
+    right: auto;
+}
+.subscribe-content .newsletter-content input {
+    padding-right: 20px;
+    margin-left: 0;
+}
+.subscribe-content .newsletter-content #validator-newsletter {
+    right: 0;
+    left: auto;
+}
+.single-blog-post .post-content {
+    margin-left: 15px;
+    margin-right: 0;
+    text-align: right;
+}
+.contact-form {
+    padding-right: 40px;
+    text-align: right;
+    padding-left: 0;
+}
+.contact-form .with-errors ul {
+    padding-right: 0;
+}
+.contact-form #msgSubmit.text-danger {
+    text-align: right !important;
+}
+.footer-content .footer-contact-info {
+    padding-right: 0;
+}
+.footer-content .footer-contact-info li:first-child {
+    margin-right: 0;
+    margin-left: 10px;
+}
+.footer-content .footer-contact-info li:last-child {
+    margin-left: 0;
+    margin-right: 10px;
+}
+.footer-content .footer-contact-info li::before {
+    left: -12px;
+    right: auto;
+}
+.footer-content .social {
+    padding-right: 0;
+}
+.copyright-area {
+    text-align: right;
+}
+.copyright-area ul {
+    padding-right: 0;
+    text-align: left;
+}
+.copyright-area ul li:first-child {
+    margin-right: 0;
+    margin-left: 10px;
+}
+.copyright-area ul li:last-child {
+    margin-left: 0;
+    margin-right: 10px;
+}
+.copyright-area ul li::before {
+    left: -15px;
+    right: auto;
+}
+.widget-area .widget_search form button {
+    left: 0;
+    right: auto;
+}
+.widget-area .widget .widget-title {
+    text-align: right;
+}
+.widget-area .widget .widget-title::before {
+    right: 0;
+    left: auto;
+}
+.widget-area .widget_axton_posts_thumb .item {
+    text-align: right;
+}
+.widget-area .widget_axton_posts_thumb .item .thumb {
+    float: right;
+    margin-left: 15px;
+    margin-right: 0;
+}
+.widget-area .widget_recent_comments ul {
+    padding-right: 0;
+    text-align: right;
+}
+.widget-area .widget_recent_comments ul li {
+    padding-right: 14px;
+    padding-left: 0;
+}
+.widget-area .widget_recent_comments ul li::before {
+    right: 0;
+    left: auto;
+}
+.widget-area .widget_recent_entries ul {
+    padding-right: 0;
+    text-align: right;
+}
+.widget-area .widget_recent_entries ul li {
+    padding-right: 14px;
+    padding-left: 0;
+}
+.widget-area .widget_recent_entries ul li::before {
+    right: 0;
+    left: auto;
+}
+.widget-area .widget_archive ul {
+    padding-right: 0;
+    text-align: right;
+}
+.widget-area .widget_archive ul li {
+    padding-right: 14px;
+    padding-left: 0;
+}
+.widget-area .widget_archive ul li::before {
+    right: 0;
+    left: auto;
+}
+.widget-area .widget_categories ul {
+    padding-right: 0;
+    text-align: right;
+}
+.widget-area .widget_categories ul li {
+    padding-right: 14px;
+    padding-left: 0;
+}
+.widget-area .widget_categories ul li::before {
+    right: 0;
+    left: auto;
+}
+.widget-area .widget_meta ul {
+    padding-right: 0;
+    text-align: right;
+}
+.widget-area .widget_meta ul li {
+    padding-right: 14px;
+    padding-left: 0;
+}
+.widget-area .widget_meta ul li::before {
+    right: 0;
+    left: auto;
+}
+.tagcloud {
+    text-align: right;
+}
+.blog-details {
+    text-align: right;
+}
+.blog-details .article-content .entry-meta ul {
+    padding-right: 0;
+}
+.blog-details .article-content .entry-meta ul li {
+    margin-left: 20px;
+    margin-right: 0;
+}
+.blog-details .article-content .entry-meta ul li:last-child {
+    margin-left: 0;
+}
+.blog-details .article-content .entry-meta ul li::before {
+    left: -15px;
+    right: auto;
+}
+blockquote::before, .blockquote::before {
+    right: 50px;
+    left: auto;
+}
+.blog-details .article-content .wp-block-gallery.columns-3 {
+    padding-right: 0;
+}
+.blog-details .article-content .article-features-list {
+    padding-right: 0;
+    margin-right: 20px;
+    margin-left: 0;
+}
+.blog-details .article-content .article-features-list li {
+    padding-right: 15px;
+    padding-left: 0;
+}
+.blog-details .article-content .article-features-list li::before {
+    right: 0;
+    left: auto;
+}
+.blog-details .article-footer .article-share .social {
+    padding-right: 0;
+    text-align: left;
+}
+.blog-details .article-footer .article-tags span {
+    margin-left: 5px;
+    margin-right: 0;
+}
+.comments-area {
+    text-align: right;
+}
+.comments-area .comment-body {
+    padding-right: 65px;
+    padding-left: 0;
+}
+.comments-area .comment-author .avatar {
+    right: -65px;
+    left: auto;
+}
+.comments-area .children {
+    margin-right: 20px;
+    margin-left: 0;
+}
+.comments-area .comment-respond .comment-form-cookies-consent {
+    padding-right: 18px;
+    padding-left: 0;
+}
+.comments-area .comment-respond .comment-form-cookies-consent input {
+    right: 0;
+    left: auto;
+}
+.projects-details-area {
+    text-align: right;
+}
+.projects-details-desc .project-details-info .single-info-box .social {
+    padding-right: 0;
+}
+.projects-details-desc .project-details-info .single-info-box .social li {
+    margin-left: 8px;
+    margin-right: 0;
+}
+.services-details-area {
+    text-align: right;
+}
+.widget-area .widget_axton_posts_thumb .item .info {
+    margin-left: 50px;
+    margin-right: 0;
+}
+.form-check .form-check-input {
+    float: right;
+    margin-right: -1.5em;
+    margin-left: 0;
+}
+.form-check {
+    padding-right: 1.5em;
+    padding-left: 0;
+}
+
+/*Start "Home Demo - 3", "Home Demo - 4" & "Home Demo - 5" RTL CSS*/
+.navbar-nav {
+    padding-right: 0;
+}
+.navbar-area-with-position-relative .others-option {
+    margin-right: 20px;
+    margin-left: 0;
+}
+.navbar-area-with-position-relative .others-option .option-item {
+    margin-left: 20px;
+    margin-right: 0;
+}
+.navbar-area-with-position-relative .others-option .option-item:last-child {
+    margin-left: 0;
+}
+.creative-about-others-content {
+    padding-right: 130px;
+    padding-left: 0;
+}
+.creative-about-others-content::before {
+    right: 50px;
+    left: auto;
+}
+.creative-service-area::before {
+    left: 0;
+    right: auto;
+}
+.creative-service-image::before {
+    right: 30px;
+    left: auto;
+}
+.creative-service-image .service-content {
+    margin: 30px auto 0 0;
+    padding-left: 92px;
+    padding-right: 0;
+}
+.creative-service-image .service-content .icon {
+    left: 0;
+    right: auto;
+}
+.creative-service-image {
+    padding-right: 50px;
+    padding-left: 0;
+}
+.creative-service-content .nav .nav-item .nav-link {
+    padding-right: 18px;
+    padding-left: 0;
+}
+.creative-service-content .nav .nav-item .nav-link::before {
+    right: 0;
+    left: auto;
+}
+.pricing-wrap-area::before {
+    right: 0;
+    left: auto;
+}
+.pricing-wrap-shape {
+    right: 10%;
+    left: auto;
+    transform: translateX(-10%);
+}
+.single-pricing-table .features-list li {
+    padding-right: 30px;
+    padding-left: 0;
+}
+.single-pricing-table .features-list li i {
+    right: 0;
+    left: auto;
+}
+.blog-wrap-card .info .title {
+    margin-right: 15px;
+    margin-left: 0;
+}
+.blog-wrap-right-card .blog-content .info .title {
+    margin-right: 15px;
+    margin-left: 0;
+}
+.subscribe-wrap-inner-content .newsletter-content button {
+    left: 0;
+    right: auto;
+}
+.contact-wrap-form {
+    padding-right: 100px;
+    padding-left: 0;
+}
+.contact-wrap-form::before {
+    right: 20px;
+    left: auto;
+}
+.copyright-wrap-social li {
+    margin-left: 10px;
+    margin-right: 0;
+}
+.copyright-wrap-social li:last-child {
+    margin-left: 0;
+}
+.contact-wrap-form #msgSubmit.text-danger {
+    text-align: right;
+}
+
+.main-container {
+    padding-right: 322px;
+    padding-left: 0;
+}
+.axton-aside {
+    right: 0;
+    left: auto;
+}
+.axton-aside .navbar-nav li a {
+    padding: 15.5px 65px 15.5px 10px;
+}
+.axton-aside .navbar-nav li a .icon {
+    right: 0;
+    left: auto;
+}
+.axton-aside .logo {
+    right: 70px;
+    left: auto;
+}
+.axton-aside .aside-footer {
+    right: 70px;
+    left: auto;
+}
+.axton-aside .aside-footer .social li {
+    margin-left: 10px;
+    margin-right: 0;
+}
+.axton-aside .aside-footer .social li:last-child {
+    margin-left: 0;
+}
+.banner-personal-image .personal-funfact {
+    left: 0;
+    right: auto;
+}
+.banner-personal-image .personal-funfact h3 .small-icon {
+    right: -5px;
+    left: auto;
+}
+.text-end {
+    text-align: left!important;
+}
+.top-info-content .info-item .default-btn:hover {
+    background-color: #0e0e0e;
+    color: #ffffff;
+}
+.creative-about-area.without-bg-color .creative-about-others-content {
+    padding-right: 30px;
+    padding-left: 0;
+}
+.creative-funfact-card {
+    padding-right: 128px;
+    padding-left: 0;
+}
+.creative-funfact-card h3 {
+    right: 0;
+    left: auto;
+}
+.creative-funfact-card h3 .small-icon {
+    right: -5px;
+    left: auto;
+}
+.creative-skills-list .skill-item .skill-bar .bar-inner .bar {
+    right: 0px;
+    left: auto;
+}
+.creative-skills-content {
+    padding-left: 35px;
+    padding-right: 0;
+}
+.creative-skills-list .skill-item .skill-header .skill-percentage {
+    left: 0;
+    right: auto;
+}
+.background-with-black-color .navbar-area-with-position-relative .others-option .option-item .default-btn:hover {
+    background-color: #0e0e0e;
+}
+.banner-personal-wrap-content .personal-social li {
+    margin-left: 10px;
+    margin-right: 0;
+}
+.banner-personal-wrap-content .personal-social li:last-child {
+    margin-left: 0;
+}
+.creative-funfact-inner-wrap-content .creative-funfact-card {
+    padding: 0px 112px 5px 0;
+}
+.contact-wrap-form .with-errors ul {
+    padding-right: 0;
+}
+.subscribe-wrap-inner-content .newsletter-content #validator-newsletter {
+    right: 0;
+    left: auto;
+}
+.projects-wrap-card .projects-content {
+    right: 0;
+    left: auto;
+}
+
+.pricing-wrap-style-box .single-pricing-table::before {
+    left: 0;
+    right: auto;
+}
+
+.section-wrap-title p {
+    margin-right: auto;
+    margin-left: 0;
+}
+
+.subscribe-wrap-inner-content .newsletter-content button img {
+    margin-right: 10px;
+    margin-left: 0;
+}
+
+.banner-personal-wrap-image {
+    margin-right: auto;
+    margin-left: 0;
+}
+
+.contact-wrap-info .contact-info-card.with-left {
+    padding-right: 40px;
+    padding-left: 0;
+}
+
+.contact-wrap-info .contact-info-card.with-left .icon {
+    right: 0;
+    left: auto;
+}
+
+.creative-service-area .container-fluid {
+    padding-left: 35px;
+    padding-right: 0;
+}
+
+.creative-service-content {
+    margin-right: auto;
+    margin-left: 0;
+}
+
+.col-lg-4:nth-child(1) .creative-service-card {
+    margin-left: auto;
+    margin-right: 0;
+}
+
+.col-lg-4:nth-child(4) .creative-service-card {
+    margin-left: auto;
+    margin-right: 0;
+}
+
+.col-lg-4:nth-child(3) .creative-service-card {
+    margin-right: auto;
+    margin-left: 0;
+}
+
+.col-lg-4:nth-child(6) .creative-service-card {
+    margin-right: auto;
+    margin-left: 0;
+}
+
+.contact-wrap-area.without-bg-color .contact-wrap-form::before {
+    right: -25px;
+    left: auto;
+}
+
+.banner-personal-image .personal-funfact h3 {
+    right: 3.5px;
+    left: auto;
+}
+
+/*End "Home Demo - 3", "Home Demo - 4" & "Home Demo - 5" RTL CSS*/
+
+
+/* RTL responsive css*/
+@media only screen and (max-width: 767px) {
+
+    .navbar-light .navbar-nav .nav-item:first-child .nav-link {
+        margin-left: 0;
+    }
+    .navbar-light .navbar-nav .nav-item:last-child .nav-link {
+        margin-right: 0;
+    }
+
+    .contact-form {
+        padding-right: 0;
+    }
+
+    /*Start "Home Demo - 3", "Home Demo - 4" & "Home Demo - 5" RTL CSS*/
+
+    .navbar-area-with-position-relative .others-option {
+        margin-right: 0;
+    }
+    .creative-about-others-content {
+        padding-right: 0;
+    }
+    .creative-service-image {
+        padding-right: 0;
+    }
+    .contact-wrap-form {
+        padding-right: 0;
+    }
+    .main-container {
+        padding-right: 0;
+    }
+    .responsive-burger-menu {
+        right: 15px;
+        left: auto;
+        padding-right: 12px;
+        padding-left: 0;
+    }
+    .axton-aside .logo {
+        right: 0;
+    }
+    .axton-aside .aside-footer {
+        right: 0;
+    }
+    .creative-about-area.without-bg-color .creative-about-others-content {
+        padding-right: 0;
+    }
+    .creative-funfact-card {
+        padding-right: 85px;
+    }
+    .creative-funfact-inner-wrap-content .creative-funfact-card {
+        padding: 5px 110px 5px 0;
+    }
+
+    .creative-service-area .container-fluid {
+        padding-right: var(--bs-gutter-x, 0.75rem);
+        padding-left: var(--bs-gutter-x, 0.75rem);
+    }
+    .section-wrap-title .text-end {
+        text-align: right !important;
+        margin-top: 20px;
+    }
+
+    /*End "Home Demo - 3", "Home Demo - 4" & "Home Demo - 5" RTL CSS*/
+}
+
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+    
+    .navbar-light .navbar-nav .nav-item:first-child .nav-link {
+        margin-left: 0;
+    }
+    .navbar-light .navbar-nav .nav-item:last-child .nav-link {
+        margin-right: 0;
+    }
+
+    /*Start "Home Demo - 3", "Home Demo - 4" & "Home Demo - 5" RTL CSS*/
+
+    .navbar-area-with-position-relative .others-option {
+        margin-right: 0;
+    }
+    .creative-about-others-content {
+        padding-right: 0;
+    }
+    .creative-service-image {
+        padding-right: 0;
+    }
+    .contact-wrap-form {
+        padding-right: 0;
+    }
+    .main-container {
+        padding-right: 0;
+    }
+    .responsive-burger-menu {
+        right: 15px;
+        left: auto;
+        padding-right: 12px;
+        padding-left: 0;
+    }
+    .axton-aside .logo {
+        right: 0;
+    }
+    .axton-aside .aside-footer {
+        right: 0;
+    }
+    .creative-about-area.without-bg-color .creative-about-others-content {
+        padding-right: 0;
+    }
+    .creative-funfact-card {
+        padding-right: 85px;
+    }
+
+    .banner-personal-wrap-image {
+        margin-right: auto;
+        margin-left: auto;
+    }
+
+    .creative-funfact-inner-wrap-content .creative-funfact-card {
+        padding: 0px 128px 5px 0;
+    }
+
+    .creative-service-area .container-fluid {
+        padding-right: var(--bs-gutter-x, 0.75rem);
+        padding-left: var(--bs-gutter-x, 0.75rem);
+    }
+    .section-wrap-title .text-end {
+        text-align: right !important;
+        margin-top: 20px;
+    }
+
+    /*End "Home Demo - 3", "Home Demo - 4" & "Home Demo - 5" RTL CSS*/
+}
+
+@media only screen and (min-width: 992px) and (max-width: 1199px) {
+
+    .overview-box .about-content {
+        padding-left: 0 !important;
+        padding-right: 50px !important;
+    } 
+
+    /*Start "Home Demo - 3", "Home Demo - 4" & "Home Demo - 5" RTL CSS*/
+    .main-container {
+        padding-right: 220px;
+    }
+    .creative-funfact-card {
+        padding-right: 80px;
+    }
+    .contact-wrap-form::before {
+        right: -2px;
+    }
+    .axton-aside .logo {
+        right: 25px;
+    }
+    .axton-aside .aside-footer {
+        right: 25px;
+    }
+
+    .creative-funfact-inner-wrap-content .creative-funfact-card {
+        padding: 0px 112px 5px 0;
+    }
+
+    .creative-service-area .container-fluid {
+        padding-right: var(--bs-gutter-x, 0.75rem);
+        padding-left: var(--bs-gutter-x, 0.75rem);
+    }
+
+    .creative-service-image::before {
+        bottom: 115px;
+    }
+    
+    /*End "Home Demo - 3", "Home Demo - 4" & "Home Demo - 5" RTL CSS*/
+}
+
+@media only screen and (min-width: 1200px) and (max-width: 1399px) {
+    .main-container {
+        padding-right: 220px;
+    }
+}
+
+@media only screen and (min-width: 1550px) {
+    .creative-service-area .container-fluid {
+        padding-left: 110px;
+        padding-right: 0;
+    }
+}
